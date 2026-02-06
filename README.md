@@ -19,13 +19,14 @@
 
 ## Arquitetura
 ```mermaid
-graph TD;
-    A[Spark Executor (JVM)];
-    A -->|Batch UTF-8 contíguo + lengths| B[Wrapper Java JNI\ncom.example.XXH3Native];
-    B -->|Arrays primitivos / ponteiros| C[Biblioteca Rust (.so)\nlibxxh3_native.so];
-    C -->|Loop nativo otimizado (SIMD / cache-friendly)| D[Algoritmo XXH3\nxxhash-rust crate];
-```
+graph TD
+    A[Spark Executor JVM] --> B[Wrapper Java JNI com.example.XXH3Native]
+    B --> C[Biblioteca Rust libxxh3_native.so]
+    C --> D[Loop nativo otimizado SIMD cache friendly]
+    D --> E[Algoritmo XXH3 xxhash rust crate]
 
+
+```
 ### Interface Nativa (JNI)
 - Assinatura: `public static native long[] xxh3_hash63_batch(byte[] data, int[] lengths, int count, long seed);`
 - Contratos:
