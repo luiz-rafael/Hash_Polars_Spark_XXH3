@@ -1,0 +1,16 @@
+services:
+  spark:
+    build: .
+    volumes:
+      - .:/opt/spark/work-dir
+      - ./native_impl/dist:/opt/spark/native_dist
+    working_dir: /opt/spark/work-dir
+    environment:
+      - LD_LIBRARY_PATH=/opt/spark/native_dist
+      # Configurações de Memória para o Container
+      - SPARK_DRIVER_MEMORY=4g
+      - SPARK_EXECUTOR_MEMORY=4g
+    # Remover limite de memoria do container (se houver no host)
+    # ou aumentar drasticamente se o host permitir
+    mem_limit: 8g 
+    command: tail -f /dev/null
