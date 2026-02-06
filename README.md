@@ -142,11 +142,6 @@ Documento elaborado para uso profissional e comprovação técnica de inovação
 - Nome: Luiz Rafael de Souza
 - Cargo: Engenheiro de Dados
 - GitHub: https://github.com/luiz-rafael
-- Perfil: Engenheiro de Dados focado em projetar e implementar pipelines e arquiteturas escaláveis que transformam dados brutos em insights acionáveis. Experiência sólida em ETL/ELT, Big Data e streaming em tempo real com Spark, Airflow, Kafka, RabbitMQ, Trino.
-
-Domínio de Python, SQL, PostgreSQL, MongoDB, BigQuery, Firestore, além de armazenamento e processamento de dados com MinIO, Iceberg, ElasticSearch. Experiência em integração de múltiplas fontes — de sistemas legados a APIs e data lakes — garantindo governança, rastreabilidade e alto desempenho.
-
-Especialista em ingestão, modelagem e orquestração de dados, combinando engenharia, arquitetura e automação para entregar soluções confiáveis, escaláveis e prontas para produção. Busco expandir continuamente minha expertise em pipelines complexos, sistemas distribuídos e soluções de dados de ponta a ponta
 
 ## Impacto Profissional
 - Contribuição substancial:
@@ -162,5 +157,4 @@ Especialista em ingestão, modelagem e orquestração de dados, combinando engen
   - Documentação técnica completa, com instruções de uso, contratos de dados e roadmap de evolução.
   - Estrutura voltada a produção, com diretrizes de observabilidade, segurança e tuning de memória, incentivando adoção por equipes e organizações.
 
-## Declaração de Originalidade e Responsabilidade Técnica
-- Este documento e a solução correlata foram concebidos, implementados e validados com rigor técnico por Luiz Rafael de Souza, seguindo boas práticas de engenharia de software e ciência de dados, visando alto desempenho, reprodutibilidade e benefício público através de tecnologias abertas e interoperáveis.
+
